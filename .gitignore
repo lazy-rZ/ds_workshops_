@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.python-version
+
+# Virtual env
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML artifacts
+mlflow.db
+mlruns/
+artifacts/
+*.joblib
+*.pkl
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db
